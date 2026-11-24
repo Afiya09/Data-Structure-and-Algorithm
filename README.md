@@ -278,6 +278,11 @@ Big O notation.
 704. Binary Search
 ---
 
+## Day-32 : Binary Search
+1. Upper Bound
+2. Lower Bound
+3. Total No. of occurrence
+Leetcode 852. Find Peak of mountain array.
 
 
 
