@@ -286,8 +286,11 @@ Leetcode 852. Find Peak of mountain array.
 ---
 
 ## Day-33 : Binary Search Problems
-1.Find the pivot index of rotated array
+1. Find the pivot index of rotated array
 Leetcode 33. Search in sorted rotated array
+---
+## Day-34: Binary Search Problem
+Leetcode 69: Sqrt(x).
 
 
 
