@@ -290,7 +290,12 @@ Leetcode 852. Find Peak of mountain array.
 Leetcode 33. Search in sorted rotated array
 ---
 ## Day-34: Binary Search Problem
-Leetcode 69: Sqrt(x).
+Leetcode 69. Sqrt(x).
+
+---
+## Day-35: Binary Search Problem
+1. Book Allocation Problem.
+2. Painter's Partition Problem.
 
 
 
