@@ -296,6 +296,16 @@ Leetcode 69. Sqrt(x).
 ## Day-35: Binary Search Problem
 1. Book Allocation Problem.
 2. Painter's Partition Problem.
+---
+
+## Day-36: Binary Search Problem
+1. Aggressive Cow
+2. EKO SPOJ
+---
+
+# Day-37: Binary Search Problem
+1. Roti Parata SPOJ Problem.
+---
 
 
 
