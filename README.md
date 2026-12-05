@@ -303,8 +303,13 @@ Leetcode 69. Sqrt(x).
 2. EKO SPOJ
 ---
 
-# Day-37: Binary Search Problem
+## Day-37: Binary Search Problem
 1. Roti Parata SPOJ Problem.
+---
+
+## Day-38: Binary Search Problem
+1. Find an Element in a Nearly Sorted Array Element can be swapped with adjacent ones.
+2. Find Single Non-Duplicate Element using Binary Search.
 ---
 
 
