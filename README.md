@@ -143,6 +143,7 @@ key learning
 Solved Leetcode problem 53. Maximum SubArray.
 
 ---
+
 ## Day15: 2D Array
 1. Print the sum of each column in 2D Array
 2. Print the sum of each row in a 2D Array
@@ -191,6 +192,7 @@ Solved Leetcode problem 53. Maximum SubArray.
 15. Delete at tail
 16. Delete at position
 17. Delete at first occurrence of value.
+    
 ---
 
 ## Day-22 : Doubly Linked List
@@ -204,6 +206,7 @@ Solved Leetcode problem 53. Maximum SubArray.
 8. Delete at head
 9. Delete at tail
 10. Delete at position
+    
 ---
 
 ## Day-23: CircularSinglyLinkedList
@@ -215,6 +218,7 @@ Solved Leetcode problem 53. Maximum SubArray.
 6. Delete at head
 7. Delete at tail
 8. Delete at position
+   
 ---
 
 ## Day-24: CirCularDoublyLinkedList
@@ -226,6 +230,7 @@ Solved Leetcode problem 53. Maximum SubArray.
 6. Delete at head
 7. Delete at tail
 8. Delete at position
+
 ---
 
 ## Day-25: OOPs
@@ -259,6 +264,7 @@ Big O notation.
 41. FizzBuzz
 268.Missing Number.
 1. Two Sum
+
 --- 
 
 ## Day-29: Leetcode
@@ -266,16 +272,19 @@ Big O notation.
 724. Find pivot index.
 53. Maximun Subarray
 121. Best time to buy and sell stock
+     
 ---
 
 ## Day-30: Leetcode
 867. Transpose Matrix
 48. Rotate Image
 57. Spiral Print Matrix
+    
 ---
 
 ## Day-31: Leetcode
 704. Binary Search
+     
 ---
 
 ## Day-32 : Binary Search
@@ -283,34 +292,46 @@ Big O notation.
 2. Lower Bound
 3. Total No. of occurrence
 Leetcode 852. Find Peak of mountain array.
+
 ---
 
 ## Day-33 : Binary Search Problems
 1. Find the pivot index of rotated array
 Leetcode 33. Search in sorted rotated array
+
 ---
+
 ## Day-34: Binary Search Problem
 Leetcode 69. Sqrt(x).
 
 ---
+
 ## Day-35: Binary Search Problem
 1. Book Allocation Problem.
 2. Painter's Partition Problem.
+   
 ---
 
 ## Day-36: Binary Search Problem
 1. Aggressive Cow
 2. EKO SPOJ
+   
 ---
 
 ## Day-37: Binary Search Problem
 1. Roti Parata SPOJ Problem.
+   
 ---
 
 ## Day-38: Binary Search Problem
 1. Find an Element in a Nearly Sorted Array Element can be swapped with adjacent ones.
 2. Find Single Non-Duplicate Element using Binary Search.
+   
 ---
+
+## Day-39: Binary Search Problem
+Leetcode 74. Search a 2D Matrix
+Leetcode 240. Search a 2D Matrix II.
 
 
 
