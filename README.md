@@ -333,6 +333,11 @@ Leetcode 69. Sqrt(x).
 Leetcode 74. Search a 2D Matrix
 Leetcode 240. Search a 2D Matrix II.
 
+---
+
+## Day-40: Binary Search Problem
+1. Row with Maximum 1's.
+
 
 
 
