@@ -337,6 +337,10 @@ Leetcode 240. Search a 2D Matrix II.
 
 ## Day-40: Binary Search Problem
 1. Row with Maximum 1's.
+---
+
+## Day-41: Binary Search Problem
+1. Unbounded Search
 
 
 
